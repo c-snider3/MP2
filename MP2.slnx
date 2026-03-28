@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MP2/MP2.vcxproj" Id="ffb49981-5b7d-4009-9de7-950ed074a284" />
+</Solution>
